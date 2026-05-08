@@ -149,7 +149,7 @@ Escolha o modo de entrevista:
 ### 1. Clone e instale
 
 ```bash
-git clone https://github.com/seu-user/entrevistador-implacavel
+git clone https://github.com/matheusmschaffer/entrevistador-implacavel
 cd entrevistador-implacavel
 npm install
 ```
