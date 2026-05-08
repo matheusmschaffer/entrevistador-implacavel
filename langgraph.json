@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "implacable-interviewer": "./src/graph/factory.ts:buildGraph"
+  },
+  "env": ".env"
+}
